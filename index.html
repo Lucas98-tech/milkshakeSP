@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <body>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
@@ -31,12 +30,11 @@
 
 </div>
 
-<div class="menu">
-<img onclick="trocarCor('#017143'); trocaImagem('./img/img1.png')" class="botao-menu" src="img/thumb1.png" alt="imagem-copinho-Starbucks">
-<img onclick="trocarCor('#eb7495'); trocaImagem('./img2.img/png')" class="botao-menu" src="img/thumb2.png" alt="imagem-copinho-Starbucks">
-<img onclick="trocarCor('#d752b1'); trocaImagem('./img/img3.png')" class="botao-menu" src="img/thumb3.png" alt="imagem-copinho-Starbucks">
- </div>
-    </body>
-
-    <script src="scripts.js"></script>
+<div class="menu" role="group" aria-label="Escolha uma bebida">
+    <button class="botao-menu" type="button" data-cor="#017143" data-imagem="img/img1.png" aria-label="Bebida verde" aria-pressed="true"><img src="img/thumb1.png" alt=""></button>
+    <button class="botao-menu" type="button" data-cor="#eb7495" data-imagem="img/img2.png" aria-label="Bebida rosa" aria-pressed="false"><img src="img/thumb2.png" alt=""></button>
+    <button class="botao-menu" type="button" data-cor="#d752b1" data-imagem="img/img3.png" aria-label="Bebida roxa" aria-pressed="false"><img src="img/thumb3.png" alt=""></button>
+</div>
+<script src="scripts.js"></script>
+</body>
 </html>
